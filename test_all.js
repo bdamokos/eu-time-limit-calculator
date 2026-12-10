@@ -181,6 +181,39 @@ async function testEuropeanCommission2027Holidays() {
     await setHolidaySystem('EP');
 }
 
+async function testEuropeanCommission2028Holidays() {
+    await setHolidaySystem('EC');
+
+    const holidays2028 = await getHolidayDatesForYear('EC', 2028);
+    assert.deepStrictEqual(holidays2028, [
+        '2028-04-13',
+        '2028-04-14',
+        '2028-04-17',
+        '2028-05-01',
+        '2028-05-09',
+        '2028-05-25',
+        '2028-05-26',
+        '2028-06-05',
+        '2028-07-21',
+        '2028-08-15',
+        '2028-11-01',
+        '2028-11-02',
+        '2028-12-25',
+        '2028-12-26',
+        '2028-12-27',
+        '2028-12-28',
+        '2028-12-29'
+    ]);
+    assert(!holidays2028.includes('2028-01-01'), 'The decision does not list 1 January, a Saturday in 2028');
+    assert(!holidays2028.includes('2028-06-23'), 'Luxembourg National Holiday remains location-specific');
+
+    const easterRes = await calculatePeriod(new Date('2028-04-12T00:00:00Z'), 2, 'working-days');
+    assert.strictEqual(iso(easterRes.finalEndDate), '2028-04-19T23:59:59.999Z');
+    assert.strictEqual(easterRes.holidayDataWarning, null);
+
+    await setHolidaySystem('EP');
+}
+
 async function testEuropeanParliament2027Holidays() {
     await setHolidaySystem('EP');
 
@@ -997,6 +1030,7 @@ const tests = [
     { name: 'Article 3(3) and 3(4)', fn: testArticle33and34 },
     { name: 'European Parliament 2027 holidays', fn: testEuropeanParliament2027Holidays },
     { name: 'European Commission 2027 holidays', fn: testEuropeanCommission2027Holidays },
+    { name: 'European Commission 2028 holidays', fn: testEuropeanCommission2028Holidays },
     { name: 'Article 3(5)', fn: testArticle35 },
     { name: 'Article 3(4) and 3(5) together', fn: testArticle34and35HolidayPeriod },
     { name: 'Country-specific holidays (Austria vs Germany)', fn: testCountrySpecificHolidays },

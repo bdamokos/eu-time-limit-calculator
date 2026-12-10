@@ -30,6 +30,9 @@ Try it out: [EU Date Calculator on GitHub Pages](https://bdamokos.github.io/eu-t
 - **European Parliament**: [Official Notice (Luxembourg, 2 July 2026)](https://www.europarl.europa.eu/traineeships/welcomePack/holidays-2027_en.pdf)
 - **European Commission**: [OJ C, C/2025/4102, 24.7.2025, ELI: http://data.europa.eu/eli/C/2025/4102/oj](https://eur-lex.europa.eu/eli/C/2025/4102/oj/eng)
 
+2028 public holiday data from:
+- **European Commission**: [OJ C, C/2026/3802, 14.7.2026, ELI: http://data.europa.eu/eli/C/2026/3802/oj](https://eur-lex.europa.eu/eli/C/2026/3802/oj/eng)
+
 ## Usage
 
 1. Select an event date and time

@@ -94,6 +94,7 @@ const strings = {
         ecSource: "European Commission holidays 2025: {sourceLink}",
         ec2026Source: "European Commission holidays 2026: {sourceLink}",
         ec2027Source: "European Commission holidays 2027: {sourceLink}",
+        ec2028Source: "European Commission holidays 2028: {sourceLink}",
         githubLink: "View source code on GitHub"
     },
 
