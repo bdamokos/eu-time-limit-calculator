@@ -147,6 +147,19 @@ async function testArticle33and34() {
     assert.strictEqual(iso(weekendRes.finalEndDate), '2025-04-07T23:59:59.999Z');
 }
 
+// Corrigendum C/2025/90113 added 24 December to Poland's 2025 list
+async function testPoland2025Corrigendum() {
+    await setHolidaySystem('PL');
+
+    const holidays2025 = await getHolidayDatesForYear('PL', 2025);
+    assert.deepStrictEqual(holidays2025.slice(-3), ['2025-12-24', '2025-12-25', '2025-12-26']);
+
+    const result = await calculatePeriod(new Date('2025-12-23T00:00:00Z'), 1, 'days');
+    assert.strictEqual(iso(result.finalEndDate), '2025-12-29T23:59:59.999Z');
+
+    await setHolidaySystem('EP');
+}
+
 async function testEuropeanCommission2027Holidays() {
     await setHolidaySystem('EC');
 
@@ -996,6 +1009,7 @@ const tests = [
     { name: 'Article 3(2)', fn: testArticle32 },
     { name: 'Article 3(3) and 3(4)', fn: testArticle33and34 },
     { name: 'European Parliament 2027 holidays', fn: testEuropeanParliament2027Holidays },
+    { name: 'Poland 2025 corrigendum', fn: testPoland2025Corrigendum },
     { name: 'European Commission 2027 holidays', fn: testEuropeanCommission2027Holidays },
     { name: 'Article 3(5)', fn: testArticle35 },
     { name: 'Article 3(4) and 3(5) together', fn: testArticle34and35HolidayPeriod },
