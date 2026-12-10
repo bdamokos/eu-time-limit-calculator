@@ -2520,6 +2520,12 @@ if (typeof module !== 'undefined' && module.exports) {
             ec2027Li.innerHTML = interpolateString(appStrings.footer.ec2027Source, { sourceLink: ec2027Link });
             currentYearList.appendChild(ec2027Li.cloneNode(true));
 
+            // EC 2028 source
+            const ec2028Li = document.createElement('li');
+            const ec2028Link = '<a href="https://eur-lex.europa.eu/eli/C/2026/3802/oj/eng" target="_blank" rel="noopener">OJ C, C/2026/3802, 14.7.2026, ELI: http://data.europa.eu/eli/C/2026/3802/oj</a>';
+            ec2028Li.innerHTML = interpolateString(appStrings.footer.ec2028Source, { sourceLink: ec2028Link });
+            currentYearList.appendChild(ec2028Li.cloneNode(true));
+
             currentYearSources.appendChild(currentYearList);
             footer.appendChild(currentYearSources);
 
