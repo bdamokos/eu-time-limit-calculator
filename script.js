@@ -2455,7 +2455,7 @@ if (typeof module !== 'undefined' && module.exports) {
 
             // Member states source
             const memberStatesLi = document.createElement('li');
-            const memberStatesLink = '<a href="https://eur-lex.europa.eu/eli/C/2024/7517/oj/eng" target="_blank" rel="noopener">OJ C, C/2024/7517, 20.12.2024, ELI: http://data.europa.eu/eli/C/2024/7517/oj</a>';
+            const memberStatesLink = '<a href="https://eur-lex.europa.eu/eli/C/2024/7517/oj/eng" target="_blank" rel="noopener">OJ C, C/2024/7517, 20.12.2024, ELI: http://data.europa.eu/eli/C/2024/7517/oj</a>, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:C_202590113" target="_blank" rel="noopener">corrigendum for Poland, C/2025/90113, 22.12.2025</a>';
             memberStatesLi.innerHTML = interpolateString(appStrings.footer.memberStatesSource, { sourceLink: memberStatesLink });
             sourcesList.appendChild(memberStatesLi);
 
