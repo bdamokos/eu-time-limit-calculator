@@ -11,7 +11,7 @@ Try it out: [EU Date Calculator on GitHub Pages](https://bdamokos.github.io/eu-t
 - Calculate end dates based on periods (hours, days, weeks, months, years)
 - Support for working days calculation (excluding weekends and holidays)
 - **Holiday System Selection**: Choose from EU Member State public holidays or EU institution calendars
-  - All 27 EU Member States with official 2026 public holidays
+  - All 27 EU Member States with official 2026 and 2027 public holidays
   - European Parliament holiday calendar
   - European Commission holiday calendar
 - Visual calendar display showing period calculation with holidays highlighted
@@ -27,6 +27,7 @@ Try it out: [EU Date Calculator on GitHub Pages](https://bdamokos.github.io/eu-t
 - **European Commission**: [OJ C, C/2025/4103, 24.7.2025](https://eur-lex.europa.eu/eli/C/2025/4103/oj) 
 
 2027 public holiday data from:
+- **EU Member States**: [Public holidays 2027, PUB/2026/1447, OJ C, C/2026/6571, 11.12.2026, ELI: http://data.europa.eu/eli/C/2026/6571/oj](https://eur-lex.europa.eu/eli/C/2026/6571/oj/eng)
 - **European Parliament**: [Official Notice (Luxembourg, 2 July 2026)](https://www.europarl.europa.eu/traineeships/welcomePack/holidays-2027_en.pdf)
 - **European Commission**: [OJ C, C/2025/4102, 24.7.2025, ELI: http://data.europa.eu/eli/C/2025/4102/oj](https://eur-lex.europa.eu/eli/C/2025/4102/oj/eng)
 

@@ -88,6 +88,7 @@ const strings = {
         holidayDataSources: "Holiday Data Sources:",
         memberStatesSource: "EU Member States public holidays 2025: {sourceLink}",
         memberStates2026Source: "EU Member States public holidays 2026: {sourceLink}",
+        memberStates2027Source: "EU Member States public holidays 2027: {sourceLink}",
         epSource: "European Parliament holidays 2025: {sourceLink}",
         ep2026Source: "European Parliament holidays 2026: {sourceLink}",
         ep2027Source: "European Parliament holidays 2027 (Brussels): {sourceLink}",

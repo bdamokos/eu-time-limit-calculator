@@ -2475,6 +2475,11 @@ if (typeof module !== 'undefined' && module.exports) {
             }
             currentYearList.appendChild(memberStates2026Li.cloneNode(true));
 
+            const memberStates2027Li = document.createElement('li');
+            const memberStates2027Link = '<a href="https://eur-lex.europa.eu/eli/C/2026/6571/oj/eng" target="_blank" rel="noopener">Public holidays 2027, PUB/2026/1447, OJ C, C/2026/6571, 11.12.2026, ELI: http://data.europa.eu/eli/C/2026/6571/oj</a>';
+            memberStates2027Li.innerHTML = interpolateString(appStrings.footer.memberStates2027Source, { sourceLink: memberStates2027Link });
+            currentYearList.appendChild(memberStates2027Li);
+
             // EP source
             const epLi = document.createElement('li');
             const epLink = '<a href="https://www.europarl.europa.eu/traineeships/welcomePack/holidays-2025_en.pdf" target="_blank" rel="noopener">European Parliament Official Notice: Public holidays and office closing days during 2025, Luxembourg, 25 July 2024 (accessed 06.06.2025)</a>';
